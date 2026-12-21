@@ -1,0 +1,11 @@
+_v: 1
+name: kong
+display_name: Kong Gateway
+description: Instruments inbound HTTP requests handled by Kong Gateway, with child spans representing proxy legs to configured
+  upstreams.
+packages:
+- name: kong
+category:
+- http.server
+systems: []
+creation_date: '2022-05-19'
